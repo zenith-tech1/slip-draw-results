@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T02:55:44Z",
+  "generatedAt": "2026-11-26T11:35:10Z",
   "fourd": [
     {
       "drawDate": "2026-08-29",
@@ -1216,7 +1216,7 @@
         "9992"
       ],
       "officialDrawNumber": 5565,
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     },
     {
       "drawDate": "2026-11-25",
@@ -1248,7 +1248,7 @@
         "8893"
       ],
       "officialDrawNumber": 5566,
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     }
   ],
   "toto": [
@@ -2348,6 +2348,50 @@
         "7": {
           "amount": "10",
           "winners": 79493
+        }
+      },
+      "source": "live_feed_merge"
+    },
+    {
+      "drawNumber": 4238,
+      "drawDate": "2026-11-26",
+      "winningNumbers": [
+        15,
+        17,
+        24,
+        34,
+        46,
+        48
+      ],
+      "additionalNumber": 31,
+      "groupPrizes": {
+        "1": {
+          "amount": null,
+          "winners": null
+        },
+        "2": {
+          "amount": "113685",
+          "winners": 3
+        },
+        "3": {
+          "amount": "2192",
+          "winners": 107
+        },
+        "4": {
+          "amount": "382",
+          "winners": 335
+        },
+        "5": {
+          "amount": "50",
+          "winners": 6251
+        },
+        "6": {
+          "amount": "25",
+          "winners": 8716
+        },
+        "7": {
+          "amount": "10",
+          "winners": 117379
         }
       },
       "source": "sgp_online_api"
