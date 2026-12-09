@@ -1,39 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T01:31:29Z",
+  "generatedAt": "2026-12-09T11:35:10Z",
   "fourd": [
-    {
-      "drawDate": "2026-09-09",
-      "firstPrize": "1853",
-      "secondPrize": "0075",
-      "thirdPrize": "4270",
-      "starterNumbers": [
-        "0644",
-        "3108",
-        "3129",
-        "3960",
-        "4317",
-        "5600",
-        "6236",
-        "6583",
-        "7959",
-        "9031"
-      ],
-      "consolationNumbers": [
-        "0699",
-        "0929",
-        "1421",
-        "1624",
-        "2584",
-        "3642",
-        "4964",
-        "7862",
-        "9240",
-        "9655"
-      ],
-      "officialDrawNumber": 5533,
-      "source": "live_feed_merge"
-    },
     {
       "drawDate": "2026-09-12",
       "firstPrize": "2710",
@@ -1120,7 +1088,7 @@
         "8894"
       ],
       "officialDrawNumber": 5567,
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     },
     {
       "drawDate": "2026-11-29",
@@ -1152,7 +1120,7 @@
         "8849"
       ],
       "officialDrawNumber": 5568,
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     },
     {
       "drawDate": "2026-12-02",
@@ -1184,7 +1152,7 @@
         "9778"
       ],
       "officialDrawNumber": 5569,
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     },
     {
       "drawDate": "2026-12-05",
@@ -1216,7 +1184,7 @@
         "8132"
       ],
       "officialDrawNumber": 5570,
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     },
     {
       "drawDate": "2026-12-06",
@@ -1248,6 +1216,38 @@
         "9236"
       ],
       "officialDrawNumber": 5571,
+      "source": "live_feed_merge"
+    },
+    {
+      "drawDate": "2026-12-09",
+      "firstPrize": "6172",
+      "secondPrize": "4876",
+      "thirdPrize": "6371",
+      "starterNumbers": [
+        "2321",
+        "2941",
+        "3865",
+        "4026",
+        "4818",
+        "5060",
+        "6368",
+        "7228",
+        "8087",
+        "8847"
+      ],
+      "consolationNumbers": [
+        "0278",
+        "1284",
+        "1335",
+        "2219",
+        "4077",
+        "5295",
+        "5610",
+        "6463",
+        "9381",
+        "9493"
+      ],
+      "officialDrawNumber": 5572,
       "source": "sgp_online_api"
     }
   ],
@@ -2306,7 +2306,7 @@
           "winners": 267439
         }
       },
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     },
     {
       "drawNumber": 4240,
@@ -2350,7 +2350,7 @@
           "winners": 616545
         }
       },
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     },
     {
       "drawNumber": 4241,
@@ -2394,7 +2394,7 @@
           "winners": 103684
         }
       },
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     }
   ]
 }
