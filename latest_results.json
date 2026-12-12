@@ -1,39 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T03:28:27Z",
+  "generatedAt": "2026-12-12T11:35:10Z",
   "fourd": [
-    {
-      "drawDate": "2026-09-12",
-      "firstPrize": "2710",
-      "secondPrize": "2469",
-      "thirdPrize": "6782",
-      "starterNumbers": [
-        "0694",
-        "1487",
-        "2871",
-        "4960",
-        "5999",
-        "6687",
-        "7884",
-        "9181",
-        "9532",
-        "9600"
-      ],
-      "consolationNumbers": [
-        "0194",
-        "1585",
-        "3320",
-        "3425",
-        "4425",
-        "6367",
-        "6577",
-        "7074",
-        "9094",
-        "9982"
-      ],
-      "officialDrawNumber": 5534,
-      "source": "live_feed_merge"
-    },
     {
       "drawDate": "2026-09-13",
       "firstPrize": "9400",
@@ -1249,6 +1217,38 @@
       ],
       "officialDrawNumber": 5572,
       "source": "live_feed_merge"
+    },
+    {
+      "drawDate": "2026-12-12",
+      "firstPrize": "5310",
+      "secondPrize": "2340",
+      "thirdPrize": "6217",
+      "starterNumbers": [
+        "2887",
+        "2893",
+        "3075",
+        "3554",
+        "4086",
+        "4179",
+        "4545",
+        "7175",
+        "8842",
+        "9801"
+      ],
+      "consolationNumbers": [
+        "1999",
+        "2740",
+        "4106",
+        "5372",
+        "5789",
+        "6897",
+        "8178",
+        "8734",
+        "8805",
+        "9269"
+      ],
+      "officialDrawNumber": 5573,
+      "source": "sgp_online_api"
     }
   ],
   "toto": [
