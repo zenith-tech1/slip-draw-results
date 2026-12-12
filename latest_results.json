@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:35:10Z",
+  "generatedAt": "2026-12-12T13:40:07Z",
   "fourd": [
     {
       "drawDate": "2026-09-13",
@@ -1248,7 +1248,7 @@
         "9269"
       ],
       "officialDrawNumber": 5573,
-      "source": "sgp_online_api"
+      "source": "live_feed_merge"
     }
   ],
   "toto": [
