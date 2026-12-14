@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T13:40:06Z",
+  "generatedAt": "2026-12-14T11:35:10Z",
   "fourd": [
     {
       "drawDate": "2026-09-16",
@@ -1253,50 +1253,6 @@
   ],
   "toto": [
     {
-      "drawNumber": 4217,
-      "drawDate": "2026-09-14",
-      "winningNumbers": [
-        6,
-        7,
-        8,
-        16,
-        18,
-        35
-      ],
-      "additionalNumber": 31,
-      "groupPrizes": {
-        "1": {
-          "amount": "1553027",
-          "winners": 2
-        },
-        "2": {
-          "amount": "108985",
-          "winners": 6
-        },
-        "3": {
-          "amount": "671",
-          "winners": 392
-        },
-        "4": {
-          "amount": "274",
-          "winners": 525
-        },
-        "5": {
-          "amount": "50",
-          "winners": 13668
-        },
-        "6": {
-          "amount": "25",
-          "winners": 13265
-        },
-        "7": {
-          "amount": "10",
-          "winners": 196644
-        }
-      },
-      "source": "live_feed_merge"
-    },
-    {
       "drawNumber": 4218,
       "drawDate": "2026-09-17",
       "winningNumbers": [
@@ -2395,6 +2351,50 @@
         }
       },
       "source": "live_feed_merge"
+    },
+    {
+      "drawNumber": 4243,
+      "drawDate": "2026-12-14",
+      "winningNumbers": [
+        7,
+        9,
+        17,
+        18,
+        45,
+        49
+      ],
+      "additionalNumber": 2,
+      "groupPrizes": {
+        "1": {
+          "amount": null,
+          "winners": null
+        },
+        "2": {
+          "amount": "66688",
+          "winners": 4
+        },
+        "3": {
+          "amount": "1853",
+          "winners": 99
+        },
+        "4": {
+          "amount": "303",
+          "winners": 331
+        },
+        "5": {
+          "amount": "50",
+          "winners": 6872
+        },
+        "6": {
+          "amount": "25",
+          "winners": 9329
+        },
+        "7": {
+          "amount": "10",
+          "winners": 119046
+        }
+      },
+      "source": "sgp_online_api"
     }
   ]
 }
