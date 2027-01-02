@@ -1,39 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T13:40:02Z",
+  "generatedAt": "2027-01-02T11:35:14Z",
   "fourd": [
-    {
-      "drawDate": "2026-10-03",
-      "firstPrize": "3670",
-      "secondPrize": "0529",
-      "thirdPrize": "6722",
-      "starterNumbers": [
-        "1043",
-        "1638",
-        "3209",
-        "5689",
-        "5805",
-        "5881",
-        "7339",
-        "8807",
-        "8812",
-        "9343"
-      ],
-      "consolationNumbers": [
-        "0418",
-        "0529",
-        "0826",
-        "1700",
-        "2630",
-        "2706",
-        "2828",
-        "6838",
-        "7083",
-        "9661"
-      ],
-      "officialDrawNumber": 5543,
-      "source": "live_feed_merge"
-    },
     {
       "drawDate": "2026-10-04",
       "firstPrize": "2812",
@@ -1249,6 +1217,38 @@
       ],
       "officialDrawNumber": 5581,
       "source": "live_feed_merge"
+    },
+    {
+      "drawDate": "2027-01-02",
+      "firstPrize": "2156",
+      "secondPrize": "8937",
+      "thirdPrize": "5096",
+      "starterNumbers": [
+        "0228",
+        "2960",
+        "4859",
+        "5314",
+        "5345",
+        "6599",
+        "7549",
+        "8509",
+        "8632",
+        "9754"
+      ],
+      "consolationNumbers": [
+        "0085",
+        "0900",
+        "2223",
+        "3137",
+        "4666",
+        "5990",
+        "7049",
+        "8909",
+        "9827",
+        "9912"
+      ],
+      "officialDrawNumber": 5582,
+      "source": "sgp_online_api"
     }
   ],
   "toto": [
@@ -2351,6 +2351,50 @@
         }
       },
       "source": "live_feed_merge"
+    },
+    {
+      "drawNumber": 4248,
+      "drawDate": "2027-01-01",
+      "winningNumbers": [
+        1,
+        9,
+        23,
+        39,
+        41,
+        44
+      ],
+      "additionalNumber": 38,
+      "groupPrizes": {
+        "1": {
+          "amount": "1798396",
+          "winners": 3
+        },
+        "2": {
+          "amount": "113583",
+          "winners": 10
+        },
+        "3": {
+          "amount": "1694",
+          "winners": 461
+        },
+        "4": {
+          "amount": "432",
+          "winners": 988
+        },
+        "5": {
+          "amount": "50",
+          "winners": 24153
+        },
+        "6": {
+          "amount": "25",
+          "winners": 29961
+        },
+        "7": {
+          "amount": "10",
+          "winners": 436999
+        }
+      },
+      "source": "sgp_online_api"
     }
   ]
 }
